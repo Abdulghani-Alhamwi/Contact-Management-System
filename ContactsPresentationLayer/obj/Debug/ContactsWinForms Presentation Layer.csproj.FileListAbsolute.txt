@@ -1,0 +1,84 @@
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 19  Contacts Solution  (Console App)  Find Contact\Contacts\bin\Debug\Contacts.exe.config
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 19  Contacts Solution  (Console App)  Find Contact\Contacts\bin\Debug\Contacts.exe
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 19  Contacts Solution  (Console App)  Find Contact\Contacts\bin\Debug\Contacts.pdb
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 19  Contacts Solution  (Console App)  Find Contact\Contacts\bin\Debug\ContactBusinessLayer.dll
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 19  Contacts Solution  (Console App)  Find Contact\Contacts\bin\Debug\ContactsDataAccessLayer.dll
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 19  Contacts Solution  (Console App)  Find Contact\Contacts\bin\Debug\ContactBusinessLayer.pdb
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 19  Contacts Solution  (Console App)  Find Contact\Contacts\bin\Debug\ContactsDataAccessLayer.pdb
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 19  Contacts Solution  (Console App)  Find Contact\Contacts\obj\Debug\ContactsWinForms Presentation Layer.csproj.AssemblyReference.cache
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 19  Contacts Solution  (Console App)  Find Contact\Contacts\obj\Debug\Contacts.Properties.Resources.resources
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 19  Contacts Solution  (Console App)  Find Contact\Contacts\obj\Debug\Contacts.frmListContacts.resources
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 19  Contacts Solution  (Console App)  Find Contact\Contacts\obj\Debug\ContactsWinForms Presentation Layer.csproj.GenerateResource.cache
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 19  Contacts Solution  (Console App)  Find Contact\Contacts\obj\Debug\ContactsWinForms Presentation Layer.csproj.CoreCompileInputs.cache
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 19  Contacts Solution  (Console App)  Find Contact\Contacts\obj\Debug\Contacts.214B732C.Up2Date
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 19  Contacts Solution  (Console App)  Find Contact\Contacts\obj\Debug\Contacts.exe
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 19  Contacts Solution  (Console App)  Find Contact\Contacts\obj\Debug\Contacts.pdb
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 19  Contacts Solution  (Console App)  Find Contact\Contacts\obj\Debug\Contacts.exe.config
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts\bin\Debug\Contacts.exe.config
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts\bin\Debug\Contacts.exe
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts\bin\Debug\Contacts.pdb
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts\bin\Debug\ContactBusinessLayer.dll
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts\bin\Debug\ContactsDataAccessLayer.dll
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts\bin\Debug\ContactBusinessLayer.pdb
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts\bin\Debug\ContactsDataAccessLayer.pdb
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts\obj\Debug\ContactsWinForms Presentation Layer.csproj.AssemblyReference.cache
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts\obj\Debug\Contacts.exe.config
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts\obj\Debug\Contacts.Properties.Resources.resources
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts\obj\Debug\Contacts.frmListContacts.resources
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts\obj\Debug\ContactsWinForms Presentation Layer.csproj.GenerateResource.cache
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts\obj\Debug\ContactsWinForms Presentation Layer.csproj.CoreCompileInputs.cache
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts\obj\Debug\Contacts.214B732C.Up2Date
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts\obj\Debug\Contacts.exe
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts\obj\Debug\Contacts.pdb
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts\obj\Debug\Contacts.frmAdd_EditContact.resources
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution  Ready to github\Contacts\bin\Debug\Contacts.exe.config
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution  Ready to github\Contacts\bin\Debug\Contacts.exe
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution  Ready to github\Contacts\bin\Debug\Contacts.pdb
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution  Ready to github\Contacts\bin\Debug\ContactBusinessLayer.dll
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution  Ready to github\Contacts\bin\Debug\ContactsDataAccessLayer.dll
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution  Ready to github\Contacts\bin\Debug\ContactBusinessLayer.pdb
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution  Ready to github\Contacts\bin\Debug\ContactsDataAccessLayer.pdb
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution  Ready to github\Contacts\obj\Debug\ContactsWinForms Presentation Layer.csproj.AssemblyReference.cache
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution  Ready to github\Contacts\obj\Debug\Contacts.exe.config
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution  Ready to github\Contacts\obj\Debug\Contacts.frmAdd_EditContact.resources
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution  Ready to github\Contacts\obj\Debug\Contacts.Properties.Resources.resources
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution  Ready to github\Contacts\obj\Debug\Contacts.frmListContacts.resources
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution  Ready to github\Contacts\obj\Debug\ContactsWinForms Presentation Layer.csproj.GenerateResource.cache
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution  Ready to github\Contacts\obj\Debug\ContactsWinForms Presentation Layer.csproj.CoreCompileInputs.cache
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution  Ready to github\Contacts\obj\Debug\Contacts.214B732C.Up2Date
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution  Ready to github\Contacts\obj\Debug\Contacts.exe
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution  Ready to github\Contacts\obj\Debug\Contacts.pdb
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution\Contacts\bin\Debug\Contacts.exe.config
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution\Contacts\bin\Debug\Contacts.exe
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution\Contacts\bin\Debug\Contacts.pdb
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution\Contacts\bin\Debug\ContactBusinessLayer.dll
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution\Contacts\bin\Debug\ContactsDataAccessLayer.dll
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution\Contacts\bin\Debug\ContactBusinessLayer.pdb
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution\Contacts\bin\Debug\ContactsDataAccessLayer.pdb
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution\Contacts\obj\Debug\ContactsWinForms Presentation Layer.csproj.AssemblyReference.cache
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution\Contacts\obj\Debug\Contacts.exe.config
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution\Contacts\obj\Debug\Contacts.frmAdd_EditContact.resources
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution\Contacts\obj\Debug\Contacts.Properties.Resources.resources
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution\Contacts\obj\Debug\Contacts.frmListContacts.resources
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution\Contacts\obj\Debug\ContactsWinForms Presentation Layer.csproj.GenerateResource.cache
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution\Contacts\obj\Debug\ContactsWinForms Presentation Layer.csproj.CoreCompileInputs.cache
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution\Contacts\obj\Debug\Contacts.214B732C.Up2Date
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution\Contacts\obj\Debug\Contacts.exe
+D:\Office\Programming Advices\Course 18  C# & Database Connectivity\Lesson 29  Contacts  WinForms\Contacts  My Solution\Contacts\obj\Debug\Contacts.pdb
+D:\My Projects\Contact Management System\Contacts  My Solution\Contacts\bin\Debug\Contacts.exe.config
+D:\My Projects\Contact Management System\Contacts  My Solution\Contacts\bin\Debug\Contacts.exe
+D:\My Projects\Contact Management System\Contacts  My Solution\Contacts\bin\Debug\Contacts.pdb
+D:\My Projects\Contact Management System\Contacts  My Solution\Contacts\bin\Debug\ContactBusinessLayer.dll
+D:\My Projects\Contact Management System\Contacts  My Solution\Contacts\bin\Debug\ContactsDataAccessLayer.dll
+D:\My Projects\Contact Management System\Contacts  My Solution\Contacts\bin\Debug\ContactBusinessLayer.pdb
+D:\My Projects\Contact Management System\Contacts  My Solution\Contacts\bin\Debug\ContactsDataAccessLayer.pdb
+D:\My Projects\Contact Management System\Contacts  My Solution\Contacts\obj\Debug\ContactsWinForms Presentation Layer.csproj.AssemblyReference.cache
+D:\My Projects\Contact Management System\Contacts  My Solution\Contacts\obj\Debug\Contacts.exe.config
+D:\My Projects\Contact Management System\Contacts  My Solution\Contacts\obj\Debug\Contacts.frmAdd_EditContact.resources
+D:\My Projects\Contact Management System\Contacts  My Solution\Contacts\obj\Debug\Contacts.Properties.Resources.resources
+D:\My Projects\Contact Management System\Contacts  My Solution\Contacts\obj\Debug\Contacts.frmListContacts.resources
+D:\My Projects\Contact Management System\Contacts  My Solution\Contacts\obj\Debug\ContactsWinForms Presentation Layer.csproj.GenerateResource.cache
+D:\My Projects\Contact Management System\Contacts  My Solution\Contacts\obj\Debug\ContactsWinForms Presentation Layer.csproj.CoreCompileInputs.cache
+D:\My Projects\Contact Management System\Contacts  My Solution\Contacts\obj\Debug\Contacts.214B732C.Up2Date
+D:\My Projects\Contact Management System\Contacts  My Solution\Contacts\obj\Debug\Contacts.exe
+D:\My Projects\Contact Management System\Contacts  My Solution\Contacts\obj\Debug\Contacts.pdb
